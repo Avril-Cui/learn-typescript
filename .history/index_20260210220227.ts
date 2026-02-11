@@ -1,0 +1,33 @@
+// Types
+let id: number = 5
+let company: string = 'Avril'
+let isPublished: boolean = true
+let x: any = 'Hello'
+
+// Composite types
+let ids: number[] = [1,2,3,4,5]
+let arr: any[] = [1, true, 'Hello']
+
+// Tuple
+let person: [number, string, boolean] = [1, 'Brad', true]
+// Tuple Array
+let employee: [number, string][]
+employee = [
+    [1, 'Avril'],
+    [2, 'Friday']
+]
+
+// Union
+let uid: string | number
+uid = 22
+uid = 'Hello'
+
+// Enum
+enum Direction1 {
+    Up = 1,
+    Down,
+    Left,
+    Right
+}
+
+console.log(Direction1.Left)

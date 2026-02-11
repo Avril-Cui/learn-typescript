@@ -1,0 +1,58 @@
+// Types
+let id: number = 5
+let company: string = 'Avril'
+let isPublished: boolean = true
+let x: any = 'Hello'
+
+// Composite types
+let ids: number[] = [1,2,3,4,5]
+let arr: any[] = [1, true, 'Hello']
+
+// Tuple
+let person: [number, string, boolean] = [1, 'Brad', true]
+// Tuple Array
+let employee: [number, string][]
+employee = [
+    [1, 'Avril'],
+    [2, 'Friday']
+]
+
+// Union
+let uid: string | number
+uid = 22
+uid = 'Hello'
+
+// Enum
+enum Direction1 {
+    Up = "Up",
+    Down = "Down",
+    Left = "Left",
+    Right = "Right"
+}
+
+// Objects
+type User = {
+    id: number,
+    name: string
+}
+
+const user: User = {
+    id: 1,
+    name: 'John',
+}
+
+// Type Assertion
+let cid: any = 1
+let customerId = <number>cid // same value but a specific type
+
+// Functions
+// Define types of all inputs and outputs
+function addNum(x: number, y: number): number {
+    return x + y
+}
+
+// Void
+function log(message: string | number): void {
+    console.log(message)
+}
+
